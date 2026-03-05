@@ -1,0 +1,20 @@
+{
+    "pythonVersion": "3.14",
+    "pythonPlatform": "Windows",
+    "pythonPath": "C:/Python314/python.exe",
+    "venvPath": "C:/Python314",
+    "include": [
+        "."
+    ],
+    "extraPaths": [
+        "."
+    ],
+    "typeCheckingMode": "basic",
+    "reportMissingImports": "none",
+    "reportMissingModuleSource": "none",
+    "reportMissingTypeStubs": "none",
+    "reportUnknownVariableType": "none",
+    "reportUnknownMemberType": "none",
+    "reportUnknownParameterType": "none",
+    "reportUnknownArgumentType": "none"
+}
